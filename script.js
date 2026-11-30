@@ -2,8 +2,8 @@ document.documentElement.classList.add("js"); // só esconde as seções se o JS
 
 /* ===== 1. DADOS (edite aqui) ===== */
 const habilidades = [
-  { nome: "HTML", nivel: 70, texto: "Estruturo páginas com tags semânticas como header, main, section e footer." },
-  { nome: "CSS", nivel: 60, texto: "Estilizo layouts responsivos com Flexbox, Grid e variáveis de cor." },
+  { nome: "HTML", nivel: 45, texto: "Estruturo páginas com tags semânticas como header, main, section e footer." },
+  { nome: "CSS", nivel: 40, texto: "Estilizo layouts responsivos com Flexbox, Grid e variáveis de cor." },
   { nome: "JavaScript", nivel: 45, texto: "Crio interação: eventos, validação de formulários e manipulação do DOM." },
   { nome: "Python", nivel: 60, texto: "Uso Python para praticar lógica e resolver exercícios com variáveis, listas, funções e estruturas de repetição." },
   { nome: "Git e GitHub", nivel: 40, texto: "Versiono meus códigos e publico meus projetos no GitHub." },
