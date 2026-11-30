@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Deniver Dehuel, estudante de Análise e Desenvolvimento de Sistemas.">
+  <title>Deniver Dehuel | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<video class="bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+ <source src="fundo2.mp4" type="video/mp4">
+ </video>
+<div class="bg-overlay"></div>
+  <header class="topo">
+    <a class="logo" href="#inicio">DD<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacao">Formação</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <p class="oi">Olá, eu sou</p>
+        <div class="nome-linha">
+        <img class="foto" src="https://avatars.githubusercontent.com/u/284777330?v=4" alt="Foto de Deniver Dehuel">
+        <h1>Dêniver Dehuel</h1>
+      </div>
+        <p class="linha">Estudante de ADS e futuro <span id="digitando" class="digitando"></span><span class="cursor" aria-hidden="true">|</span></p>
+        <p class="resumo">Aprendendo a criar sites e sistemas do zero, com foco em interfaces claras e fáceis de usar, resolução de problemas e criar soluções.</p>
+        <div class="acoes">
+          <a class="btn btn-cheio" href="#projetos">Ver projetos</a>
+          <a class="btn" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+      <div class="janela" aria-hidden="true">
+        <div class="janela-topo"><i></i><i></i><i></i><span>deniver.js</span></div>
+<pre><code><b class="k">const</b> Dêniver = {
+  curso: <b class="s">"Análise e Desenvolvimento de Sistemas"</b>,
+   periodo: <b class="n">2º</b> <!-- <b class="c">// de 5</b> -->
+  estudando: [<b class="s">"HTML"</b>, <b class="s">"CSS"</b>, <b class="s">"JavaScript"</b>, 
+               <b class="s">"Python"</b>,<b class="s">"SQL"</b>],
+  objetivo: <b class="s">"Dev Júnior"</b>,
+  aberto: <b class="n">true</b>
+};</code></pre>
+      </div>
+    </section>
+
+    <section class="secao reveal" id="sobre">
+      <h2>Sobre mim</h2>
+      <div class="sobre-grid">
+        <p>Estou cursando o 2º periodo e Desenvolvimento de Sistemas e em paralelo o curso Jovem Tech. Gosto de transformar uma ideia em algo que funciona na tela e que qualquer pessoa consegue usar. Hoje estou focado em front-end e em construir meu primeiro portfólio.</p>
+        <ul class="fatos">
+          <li><strong>2º período de ADS</strong> </li>
+          <li><strong>Front-end</strong> Módulo do curso Jovem Tech</li>
+          <li><strong>Júnior</strong> em formação</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao reveal" id="habilidades">
+      <h2>Habilidades</h2>
+      <p class="sub">Clique em uma habilidade para ver como eu uso na prática.</p>
+      <div class="chips" id="chips"></div>
+      <div class="detalhe" id="detalhe" aria-live="polite">
+        <p id="detalheTexto">Escolha uma habilidade acima.</p>
+        <div class="barra" aria-hidden="true"><div class="barra-fill" id="barra"></div></div>
+        <small id="nivel"></small>
+      </div>
+    </section>
+
+    <section class="secao reveal" id="formacao">
+      <h2>Formação</h2>
+      <ol class="linha-tempo">
+        <li><strong>Engenharia Florestal</strong><span>Concluido.</span></li>
+        <li><strong>Análise e Desenvolvimento de Sistemas</strong><span>Cursando.</span></li>
+         <li><strong>Curso Jovem Tech</strong><span>Trilha básica.</span></li>
+        <!-- <li><strong>Disciplina atual: Front-end</strong><span>HTML, CSS e JavaScript, em andamento</span></li> -->
+        <!-- <li><strong>Primeiro portfólio</strong><span></span></li> -->
+      </ol>
+    </section>
+
+    <section class="secao reveal" id="projetos">
+      <h2>Projetos</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar projetos"></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="secao reveal" id="contato">
+      <h2>Contato</h2>
+      <div class="contato-grid">
+        <div>
+          <p>Vamos conversar? Me encontre nas redes ou envie uma mensagem.</p>
+          <p class="links">
+            <a class="btn" href="https://www.linkedin.com/in/deniverdehuel/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/DeniverDehuel" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+        <form id="form" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name">
+          <small class="erro" data-erro="nome"></small>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+          <small class="erro" data-erro="email"></small>
+          <label for="msg">Mensagem</label>
+          <textarea id="msg" name="msg" rows="4"></textarea>
+          <small class="erro" data-erro="msg"></small>
+          <button class="btn btn-cheio" type="submit">Enviar mensagem</button>
+          <p class="ok" id="ok" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">© <span id="ano"></span> Deniver Dehuel. Feito com HTML, CSS e JavaScript.</footer>
+</body>
+</html>
