@@ -121,9 +121,22 @@ form.addEventListener("submit", e => {
   const v1 = erro("nome", nome.length < 2 ? "Digite seu nome." : "");
   const v2 = erro("email", /^\S+@\S+\.\S+$/.test(email) ? "" : "Digite um e-mail válido, como nome@email.com.");
   const v3 = erro("msg", msg.length < 10 ? "Escreva pelo menos 10 caracteres." : "");
-  if (v1 && v2 && v3) {
-    ok.textContent = `Obrigado, ${nome}! Sua mensagem foi validada (envio simulado).`;
-    form.reset();
+    if (v1 && v2 && v3) {
+    const botao = form.querySelector("button[type=submit]");
+    botao.disabled = true;
+    botao.textContent = "Enviando...";
+    fetch("https://formspree.io/f/mnpvadnd", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ name: nome, email: email, message: msg })
+    })
+      .then(r => {
+        if (!r.ok) throw new Error("falha");
+        ok.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
+        form.reset();
+      })
+      .catch(() => { ok.textContent = "Não foi possível enviar agora. Tente pelo LinkedIn ou GitHub."; })
+      .finally(() => { botao.disabled = false; botao.textContent = "Enviar mensagem"; });
   }
 });
 
