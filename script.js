@@ -16,6 +16,7 @@ const projetos = [
   { titulo: "Exercicios em JS", desc: "Exercícios em JavaScript aprendidos no curso Jovem Tech ", tags: ["JavaScript"], link: "https://github.com/DeniverDehuel/ModuloJsLogicaJT" },
   { titulo: "Calculadora", desc: "Operações básicas com Python", tags: ["Python"], link: "https://github.com/DeniverDehuel/Calculadora-em-python" },
   { titulo: "Par ou ímpar", desc: "Um jogo de Par ou ímpar em que praticamos estruturas de repetição.", tags: ["Python"], link: "https://github.com/DeniverDehuel/Jogo-de-Par-ou-mpar" },
+  { titulo: "Calculadora de IMC", desc: "Calcula o Índice de Massa Corporal a partir do peso e da altura e mostra a classificação.", tags: ["Html, CSS, JavaScript"], link: "https://github.com/DeniverDehuel/Calculadora-IMC" },
 ];
 
 /* ===== 2. MENU MOBILE ===== */
