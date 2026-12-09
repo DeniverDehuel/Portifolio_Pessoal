@@ -17,6 +17,7 @@ const projetos = [
   { titulo: "Calculadora", desc: "Operações básicas com Python", tags: ["Python"], link: "https://github.com/DeniverDehuel/Calculadora-em-python" },
   { titulo: "Par ou ímpar", desc: "Um jogo de Par ou ímpar em que praticamos estruturas de repetição.", tags: ["Python"], link: "https://github.com/DeniverDehuel/Jogo-de-Par-ou-mpar" },
   { titulo: "Calculadora de IMC", desc: "Calcula o Índice de Massa Corporal a partir do peso e da altura e mostra a classificação.", tags: ["Html, CSS, JavaScript"], link: "https://github.com/DeniverDehuel/Calculadora-IMC" },
+  { titulo: "Landing Page Zé Peixe", desc: "Landing page em homenagem a José Martins Ribeiro Nunes (Zé Peixe), histórico prático do Rio Sergipe e patrimônio cultural de Aracaju.", tags: ["Html, CSS "], link: "https://github.com/marcusjrofc/ze-peixe-web" },
 ];
 
 /* ===== 2. MENU MOBILE ===== */
